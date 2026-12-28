@@ -6,16 +6,4 @@ setup(
     install_requires=[
         "django",
     ],
-    setup_requires=[
-        "pytest-runner",
-    ],
-    tests_require=[
-        "flake8<5",
-        "flake8-bugbear",
-        "pytest",
-        "pytest-black",
-        "pytest-cov",
-        "pytest-flake8",
-        "pytest-mock",
-    ],
 )
